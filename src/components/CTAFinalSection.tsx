@@ -15,10 +15,10 @@ const CTAFinalSection = () => (
       <p className="mt-6 text-sm text-muted-foreground">
         Pagamento seguro • Acesso imediato • Garantia de 7 dias
       </p>
+      <div className="mt-4 flex flex-wrap items-center justify-center gap-4">
+        <img src="/icons/google-secure.svg" alt="Google Seguro" className="h-8 w-auto" />
+      </div>
 
-      <p className="mt-12 font-serif text-lg italic text-muted-foreground">
-        "Nunca é tarde para recomeçar."
-      </p>
     </div>
   </section>
 );

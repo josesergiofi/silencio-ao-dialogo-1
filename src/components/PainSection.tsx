@@ -1,3 +1,13 @@
+import { Check } from "lucide-react";
+
+const items = [
+  "Reuniões de família onde o silêncio pesa mais que as palavras.",
+  "Datas importantes que passam sem um telefonema.",
+  "A sensação de que você está perdendo alguém que ainda está ali.",
+  "A culpa de não saber o que fez de errado.",
+  "O medo de que o tempo só esteja piorando tudo.",
+];
+
 const PainSection = () => (
   <section className="section-spacing bg-warm">
     <div className="container-narrow text-center">
@@ -5,13 +15,14 @@ const PainSection = () => (
         Você reconhece essa dor?
       </h2>
 
-      <div className="space-y-5 text-lg text-foreground leading-relaxed">
-        <p>Reuniões de família onde o silêncio pesa mais que as palavras.</p>
-        <p>Datas importantes que passam sem um telefonema.</p>
-        <p>A sensação de que você está perdendo alguém que ainda está ali.</p>
-        <p>A culpa de não saber o que fez de errado.</p>
-        <p>O medo de que o tempo só esteja piorando tudo.</p>
-      </div>
+      <ul className="space-y-5 text-left max-w-2xl mx-auto">
+        {items.map((item, i) => (
+          <li key={i} className="flex items-start gap-3 text-lg text-foreground leading-relaxed">
+            <Check className="mt-1 h-5 w-5 shrink-0 text-primary" strokeWidth={2.5} />
+            <span>{item}</span>
+          </li>
+        ))}
+      </ul>
 
       {/* Highlighted card */}
       <div className="mt-12 rounded-xl bg-highlight border border-accent/20 px-8 py-8 shadow-sm">

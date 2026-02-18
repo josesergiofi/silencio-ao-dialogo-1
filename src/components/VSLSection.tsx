@@ -11,18 +11,12 @@ const VSLSection = () => (
 
       {/* VSL Script in scannable text */}
       <div className="space-y-6 text-center text-lg leading-relaxed text-foreground">
-        <p>Você já tentou ligar… e ele não atendeu?</p>
-        <p>Já mandou mensagem… e ficou no vácuo?</p>
-        <p>Já quis dizer "eu te amo"… mas a palavra travou?</p>
-        <p className="text-muted-foreground text-base">— — —</p>
-        <p>Você não está sozinho. E não é culpa só sua.</p>
+        <p className="font-bold">Você já tentou ligar… e ele não atendeu?</p>
+        <p className="font-bold">Já mandou mensagem… e ficou no vácuo?</p>
+        <p className="font-bold">Já quis dizer "eu te amo"… mas a palavra travou?</p>
+        <p className="text-muted-foreground text-base font-bold">— — —</p>
         <p>
-          Existe um caminho — e ele não começa com uma conversa difícil.
-          <br />
-          Começa com uma <strong className="text-primary">mudança de postura</strong>.
-        </p>
-        <p>
-          O ebook <em className="font-serif">"Do Silêncio ao Diálogo"</em> foi criado para pais e mães que amam profundamente,
+          O guia <em className="font-serif">"Do Silêncio ao Diálogo"</em> foi criado para pais e mães que amam profundamente,
           mas não sabem mais como se conectar.
         </p>
         <p className="font-serif text-xl text-primary italic">

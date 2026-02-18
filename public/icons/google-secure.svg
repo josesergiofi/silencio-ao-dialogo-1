@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="32" viewBox="0 0 170 32" role="img" aria-label="Google Seguro">
+  <rect width="170" height="32" fill="none" />
+  <path
+    d="M16 4 L28 8 V16 C28 22 23 26 16 28 C9 26 4 22 4 16 V8 Z"
+    fill="none"
+    stroke="#34A853"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+  <path d="M10 16 L14 20 L22 12" fill="none" stroke="#34A853" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="38" y="22" font-family="Arial, sans-serif" font-size="18" font-weight="600" fill="#5F6368">Google Seguro</text>
+</svg>
