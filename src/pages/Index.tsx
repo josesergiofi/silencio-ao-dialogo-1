@@ -1,14 +1,27 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import HeroSection from "@/components/HeroSection";
+import VSLSection from "@/components/VSLSection";
+import PainSection from "@/components/PainSection";
+import MechanismSection from "@/components/MechanismSection";
+import TestimonialsSection from "@/components/TestimonialsSection";
+import TransformationSection from "@/components/TransformationSection";
+import UrgencySection from "@/components/UrgencySection";
+import ProductPositioning from "@/components/ProductPositioning";
+import CTAFinalSection from "@/components/CTAFinalSection";
+import FooterSection from "@/components/FooterSection";
 
-const Index = () => {
-  return (
-    <div className="flex min-h-screen items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
-      </div>
-    </div>
-  );
-};
+const Index = () => (
+  <main className="overflow-x-hidden">
+    <HeroSection />
+    <VSLSection />
+    <PainSection />
+    <MechanismSection />
+    <TestimonialsSection />
+    <TransformationSection />
+    <UrgencySection />
+    <ProductPositioning />
+    <CTAFinalSection />
+    <FooterSection />
+  </main>
+);
 
 export default Index;
