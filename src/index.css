@@ -106,3 +106,30 @@
   .fade-in-delay-2 { animation-delay: 0.3s; }
   .fade-in-delay-3 { animation-delay: 0.45s; }
 }
+
+.trust-badges {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 0.875rem;
+  color: hsl(var(--muted-foreground));
+}
+
+.trust-badges__text {
+  display: block;
+}
+
+.trust-badges__icon {
+  height: 32px;
+  width: auto;
+}
+
+@media (max-width: 640px) {
+  .trust-badges {
+    flex-direction: column;
+  }
+}

@@ -1,7 +1,6 @@
 import HeroSection from "@/components/HeroSection";
 import VSLSection from "@/components/VSLSection";
 import PainSection from "@/components/PainSection";
-import MechanismSection from "@/components/MechanismSection";
 import TestimonialsSection from "@/components/TestimonialsSection";
 import TransformationSection from "@/components/TransformationSection";
 import UrgencySection from "@/components/UrgencySection";
@@ -14,7 +13,6 @@ const Index = () => (
     <HeroSection />
     <VSLSection />
     <PainSection />
-    <MechanismSection />
     <TestimonialsSection />
     <TransformationSection />
     <UrgencySection />

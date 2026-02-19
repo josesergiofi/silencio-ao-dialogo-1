@@ -1,3 +1,5 @@
+import { Star } from "lucide-react";
+
 const testimonials = [
   {
     text: "Depois de 3 anos sem conversar direito com minha filha, segui as atividades do guia. Na segunda semana, ela me ligou. Chorei como não chorava há anos.",
@@ -26,6 +28,15 @@ const TestimonialsSection = () => (
             key={i}
             className="rounded-xl bg-card p-8 shadow-sm border border-border"
           >
+            <div className="mb-3 flex items-center justify-center gap-1 text-primary">
+              {Array.from({ length: 5 }).map((_, starIndex) => (
+                <Star
+                  key={starIndex}
+                  className="h-4 w-4 fill-current"
+                  strokeWidth={0}
+                />
+              ))}
+            </div>
             <p className="text-lg italic text-foreground leading-relaxed mb-4">
               "{t.text}"
             </p>
